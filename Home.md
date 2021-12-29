@@ -1,0 +1,1 @@
+<p align="center"><img src="https://img.shields.io/github/workflow/status/ItsWagPvP/EconomyPlus/EconomyPlus?style=for-the-badge" title="build"></p> <p align="center"><img src="https://img.shields.io/github/license/ItsWagPvP/EconomyPlus?style=for-the-badge" title="license"></p>
